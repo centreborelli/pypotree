@@ -2542,6 +2542,8 @@ Potree.WorkerPool = class WorkerPool{
       // https://stackoverflow.com/questions/10343913/how-to-create-a-web-worker-from-a-string
       // to load get the code uses an asynchronous get:
       // https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest/Synchronous_and_Asynchronous_Requests
+      
+      let worker;
 
 		var xhr = new XMLHttpRequest();
 		xhr.open('GET', url, true);  
@@ -2556,12 +2558,12 @@ Potree.WorkerPool = class WorkerPool{
                //	let worker = new Worker(url);
          
          			let blob = new Blob([blobworker], {type: 'application/javascript'});
-         	 		let worker = new Worker(URL.createObjectURL(blob));
+         	 		worker = new Worker(URL.createObjectURL(blob));
          			//let worker = new Worker(url);
          			this.workers[url].push(worker);
          		}
          
-         		let worker = this.workers[url].pop();
+         		worker = this.workers[url].pop();
          
          
       		} else {
