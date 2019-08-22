@@ -2544,8 +2544,8 @@ Potree.WorkerPool = class WorkerPool{
       // https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest/Synchronous_and_Asynchronous_Requests
 
 		var xhr = new XMLHttpRequest();
-		xhr.open('GET', strUrl, true);  
-		console.log(strUrl);
+		xhr.open('GET', url, true);  
+		console.log(url);
 		xhr.onload = function (e) {
    		if (xhr.readyState === 4) {
       		if (xhr.status === 200) {
