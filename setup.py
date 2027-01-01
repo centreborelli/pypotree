@@ -34,7 +34,7 @@ requirements = [ 'numpy',
 
 
 setup(name="pypotree",
-      version="1.0.5",
+      version="1.0.6",
       description='Potree visualization for jypyter notebooks',
       long_description=readme(),
       long_description_content_type='text/markdown',
@@ -46,5 +46,5 @@ setup(name="pypotree",
       cmdclass={'develop': CustomDevelop,
                 'build_py': CustomBuildPy},
       include_package_data=True,
-      python_requires='>=2.7',
+      python_requires='>=3.7',
       zip_safe=False)
